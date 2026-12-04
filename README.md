@@ -56,7 +56,8 @@ At my org now (B2B SaaS):
 
 - **SOC 2 Type II + ISO 27001:2022** — program ownership across 100+ controls
 - **AI governance** — AI inventory, risk classification, impact assessment, vendor questionnaires (ISO 42001 / NIST AI RMF aligned)
-- **Questionnaire automation** — Vanta admin + Copilot-assisted due diligence supporting deals up to $10M
+- **Questionnaire automation** — Vanta admin + Copilot-assisted due diligence; at one point that automation supported deal flow totaling up to $10M
+- **Questionnaire volume** — completed 1,000+ security / due-diligence questionnaires
 - **Audit prep** — cut preparation effort roughly in half with evidence workflows
 
 ---
