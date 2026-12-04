@@ -75,12 +75,10 @@ At my org now (B2B SaaS):
 
 ## What I'm open to
 
-Remote roles where governance is engineered, not theater:
-
 - GRC Engineer / Senior GRC
 - AI Governance Analyst / AI Risk
 - Customer Trust / Security Assurance
-- Third-Party Risk (automation-heavy)
+- Third-Party Risk
 
 ## Let's connect
 
