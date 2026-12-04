@@ -3,12 +3,13 @@
 # Hi, I'm Josh
 ### GRC Engineer · AI Governance · Evidence as Code
 
-**Portfolio:** [yehoshua.dev](https://yehoshua.dev) · **LinkedIn:** [joshua-s17](https://www.linkedin.com/in/joshua-s17/)
+**Portfolio:** [yehoshua.dev](https://yehoshua.dev) · **Connect:** [linkedin.com/in/joshua-s17](https://www.linkedin.com/in/joshua-s17/)
 
 [![CISSP](https://img.shields.io/badge/CISSP-Active-0052CC?style=flat-square&logo=isc2&logoColor=white)](https://www.isc2.org/)
 [![ISO 42001](https://img.shields.io/badge/ISO_42001-Lead_Auditor-006400?style=flat-square)](https://www.iso.org/)
 [![ISO 27701](https://img.shields.io/badge/ISO_27701-Lead_Auditor-006400?style=flat-square)](https://www.iso.org/)
 [![ISO 27001](https://img.shields.io/badge/ISO_27001-Lead_Auditor-006400?style=flat-square)](https://www.iso.org/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-joshua--s17-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joshua-s17/)
 [![Open to Work](https://img.shields.io/badge/Open_to-Remote_GRC_%26_AI_Governance-0A66C2?style=flat-square)](https://www.linkedin.com/in/joshua-s17/)
 
 </div>
@@ -20,6 +21,8 @@
 I build governance that can say no. Day job: I own SOC 2 Type II and ISO 27001 for a B2B SaaS product company. Publicly: I ship AI governance decisioning and evidence-as-code labs hiring managers can replay.
 
 I don't just write policies — I encode the control intent into systems, questionnaires, and infrastructure evidence.
+
+If you're hiring or want to compare notes on GRC engineering / AI governance, the best place to reach me is [LinkedIn](https://www.linkedin.com/in/joshua-s17/).
 
 ---
 
@@ -78,7 +81,10 @@ Remote roles where governance is engineered, not theater:
 - Customer Trust / Security Assurance
 - Third-Party Risk (automation-heavy)
 
-Want to talk? Reach out on [LinkedIn](https://www.linkedin.com/in/joshua-s17/).
+## Let's connect
+
+No email on this profile. Message me on LinkedIn:  
+[https://www.linkedin.com/in/joshua-s17/](https://www.linkedin.com/in/joshua-s17/)
 
 <div align="center">
 
