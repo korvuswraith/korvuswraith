@@ -3,7 +3,7 @@
 # Hi, I'm Josh
 ### GRC Engineer · AI Governance · Evidence as Code
 
-**Email:** joshuacsitompul@gmail.com · **Portfolio:** [yehoshua.dev](https://yehoshua.dev) · **LinkedIn:** [joshua-s17](https://www.linkedin.com/in/joshua-s17/)
+**Portfolio:** [yehoshua.dev](https://yehoshua.dev) · **LinkedIn:** [joshua-s17](https://www.linkedin.com/in/joshua-s17/)
 
 [![CISSP](https://img.shields.io/badge/CISSP-Active-0052CC?style=flat-square&logo=isc2&logoColor=white)](https://www.isc2.org/)
 [![ISO 42001](https://img.shields.io/badge/ISO_42001-Lead_Auditor-006400?style=flat-square)](https://www.iso.org/)
@@ -49,7 +49,7 @@ I don't just write policies — I encode the control intent into systems, questi
 
 ## What I've owned
 
-At **Patch My PC** (B2B SaaS):
+At my org now (B2B SaaS):
 
 - **SOC 2 Type II + ISO 27001:2022** — program ownership across 100+ controls
 - **AI governance** — AI inventory, risk classification, impact assessment, vendor questionnaires (ISO 42001 / NIST AI RMF aligned)
@@ -77,6 +77,8 @@ Remote roles where governance is engineered, not theater:
 - AI Governance Analyst / AI Risk
 - Customer Trust / Security Assurance
 - Third-Party Risk (automation-heavy)
+
+Want to talk? Reach out on [LinkedIn](https://www.linkedin.com/in/joshua-s17/).
 
 <div align="center">
 
