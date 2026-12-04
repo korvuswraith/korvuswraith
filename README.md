@@ -82,7 +82,7 @@ At my org now (B2B SaaS):
 
 ## Let's connect
 
-No email on this profile. Message me on LinkedIn:  
+Message me on LinkedIn:  
 [https://www.linkedin.com/in/joshua-s17/](https://www.linkedin.com/in/joshua-s17/)
 
 <div align="center">
