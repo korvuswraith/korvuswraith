@@ -18,9 +18,9 @@
 
 ## Who I Am
 
-I build governance that can say no. Day job: I own SOC 2 Type II and ISO 27001 for a B2B SaaS product company. Publicly: I ship AI governance decisioning and evidence-as-code labs hiring managers can replay.
+I lead SOC 2 Type II and ISO 27001 for a B2B SaaS company, and I publish GRC / AI governance labs on the side.
 
-I don't just write policies — I encode the control intent into systems, questionnaires, and infrastructure evidence.
+I turn control intent into systems, questionnaires, and infrastructure evidence.
 
 If you're hiring or want to compare notes on GRC engineering / AI governance, the best place to reach me is [LinkedIn](https://www.linkedin.com/in/joshua-s17/).
 
@@ -33,7 +33,7 @@ If you're hiring or want to compare notes on GRC engineering / AI governance, th
 - **GRC Engineering** — control automation, Vanta workflows, questionnaire pipelines, cross-framework mapping
 - **Evidence as Code** — Terraform primitives, hashed manifests, immutable evidence vaults
 
-**Also in the kit**
+**Also:**
 - Third-party / vendor risk automation
 - Privacy (ISO 27701) and customer trust reviews
 
@@ -85,8 +85,3 @@ At my org now (B2B SaaS):
 Message me on LinkedIn:  
 [https://www.linkedin.com/in/joshua-s17/](https://www.linkedin.com/in/joshua-s17/)
 
-<div align="center">
-
-**Governance that can say no earns trust.**
-
-</div>
